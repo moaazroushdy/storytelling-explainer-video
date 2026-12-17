@@ -1,0 +1,734 @@
+{
+ "library": "sami-leila-80-pose-library",
+ "standard": "40 poses per character, mirrored emotion matrix (fine-arts-character-drawing skill §10)",
+ "wardrobe_lock": {
+  "sami": "teal tailored blazer worn open, white shirt open collar no tie, coral pocket square, navy slim trousers, brown belt, brown elegant shoes — smart-casual professional elegant",
+  "leila": "coral wrap dress knee length, thin gold belt, gold drop earrings, nude elegant heels — smart-casual professional elegant"
+ },
+ "characters": {
+  "sami": [
+   {
+    "ar": "ترحيب وتقديم",
+    "beat": "hook / opening",
+    "emotion": "warm confidence",
+    "id": "welcome-presenting",
+    "n": 1,
+    "pair": "same pose, eye contact",
+    "file": "sami/pose-01-welcome-presenting.webp"
+   },
+   {
+    "ar": "شرح بإيدين مفتوحة",
+    "beat": "mechanism / teaching",
+    "emotion": "clarity",
+    "id": "explaining-open-hands",
+    "n": 2,
+    "pair": "listener 15",
+    "file": "sami/pose-02-explaining-open-hands.webp"
+   },
+   {
+    "ar": "إشارة لشارت",
+    "beat": "proof / numbers",
+    "emotion": "evidence",
+    "id": "pointing-at-chart",
+    "n": 3,
+    "pair": "curious 36",
+    "file": "sami/pose-03-pointing-at-chart.webp"
+   },
+   {
+    "ar": "تفكير",
+    "beat": "discovery / decision",
+    "emotion": "consideration",
+    "id": "thinking",
+    "n": 4,
+    "pair": "explaining 2",
+    "file": "sami/pose-04-thinking.webp"
+   },
+   {
+    "ar": "لحظة فكرة",
+    "beat": "turning point",
+    "emotion": "delight insight",
+    "id": "idea-eureka",
+    "n": 5,
+    "pair": "surprised 6",
+    "file": "sami/pose-05-idea-eureka.webp"
+   },
+   {
+    "ar": "اندهاش",
+    "beat": "hook / reveal",
+    "emotion": "surprise",
+    "id": "surprised",
+    "n": 6,
+    "pair": "idea 5",
+    "file": "sami/pose-06-surprised.webp"
+   },
+   {
+    "ar": "صدمة",
+    "beat": "problem stakes",
+    "emotion": "shock",
+    "id": "shocked",
+    "n": 7,
+    "pair": "worried 33",
+    "file": "sami/pose-07-shocked.webp"
+   },
+   {
+    "ar": "احتفال",
+    "beat": "payoff / close",
+    "emotion": "joy",
+    "id": "celebrating-arms-up",
+    "n": 8,
+    "pair": "same pose",
+    "file": "sami/pose-08-celebrating-arms-up.webp"
+   },
+   {
+    "ar": "نصر",
+    "beat": "win beat",
+    "emotion": "triumph",
+    "id": "fist-pump-victory",
+    "n": 9,
+    "pair": "celebrating 8",
+    "file": "sami/pose-09-fist-pump-victory.webp"
+   },
+   {
+    "ar": "حزن وهزيمة",
+    "beat": "problem / loss",
+    "emotion": "defeat",
+    "id": "sad-defeated",
+    "n": 10,
+    "pair": "stop-hand 16",
+    "file": "sami/pose-10-sad-defeated.webp"
+   },
+   {
+    "ar": "رفض وندم",
+    "beat": "failed attempt",
+    "emotion": "rejection",
+    "id": "facepalm-rejected",
+    "n": 11,
+    "pair": "sad 10",
+    "file": "sami/pose-11-facepalm-rejected.webp"
+   },
+   {
+    "ar": "غضب مكتوم",
+    "beat": "conflict",
+    "emotion": "anger held",
+    "id": "suppressed-anger",
+    "n": 12,
+    "pair": "negotiating 17",
+    "file": "sami/pose-12-suppressed-anger.webp"
+   },
+   {
+    "ar": "ثقة",
+    "beat": "authority / close",
+    "emotion": "certainty",
+    "id": "confident-stance",
+    "n": 13,
+    "pair": "suspicious 34",
+    "file": "sami/pose-13-confident-stance.webp"
+   },
+   {
+    "ar": "حيرة وسؤال",
+    "beat": "objection / question",
+    "emotion": "uncertainty",
+    "id": "shrugging-questioning",
+    "n": 14,
+    "pair": "explaining 2",
+    "file": "sami/pose-14-shrugging-questioning.webp"
+   },
+   {
+    "ar": "إنصات",
+    "beat": "discovery",
+    "emotion": "attention",
+    "id": "listening-intently",
+    "n": 15,
+    "pair": "explaining 2",
+    "file": "sami/pose-15-listening-intently.webp"
+   },
+   {
+    "ar": "اعتراض ووقف",
+    "beat": "objection",
+    "emotion": "resistance",
+    "id": "stop-hand-objection",
+    "n": 16,
+    "pair": "negotiating 17",
+    "file": "sami/pose-16-stop-hand-objection.webp"
+   },
+   {
+    "ar": "تفاوض وتهدئة",
+    "beat": "objection loop",
+    "emotion": "calm control",
+    "id": "negotiating-calming",
+    "n": 17,
+    "pair": "stop-hand 16",
+    "file": "sami/pose-17-negotiating-calming.webp"
+   },
+   {
+    "ar": "مصافحة واتفاق",
+    "beat": "close",
+    "emotion": "agreement",
+    "id": "handshake-ready",
+    "n": 18,
+    "pair": "mirror handshake 18",
+    "file": "sami/pose-18-handshake-ready.webp"
+   },
+   {
+    "ar": "مكالمة",
+    "beat": "sales call",
+    "emotion": "engaged",
+    "id": "phone-call",
+    "n": 19,
+    "pair": "listening 15",
+    "file": "sami/pose-19-phone-call.webp"
+   },
+   {
+    "ar": "شغل على لابتوب",
+    "beat": "work / system",
+    "emotion": "productive",
+    "id": "laptop-working",
+    "n": 20,
+    "pair": "writing 21",
+    "file": "sami/pose-20-laptop-working.webp"
+   },
+   {
+    "ar": "كتابة ملاحظات",
+    "beat": "discovery notes",
+    "emotion": "diligence",
+    "id": "writing-notes",
+    "n": 21,
+    "pair": "laptop 20",
+    "file": "sami/pose-21-writing-notes.webp"
+   },
+   {
+    "ar": "عدّ فلوس وقيمة",
+    "beat": "price / offer",
+    "emotion": "value",
+    "id": "counting-money",
+    "n": 22,
+    "pair": "suspicious 34",
+    "file": "sami/pose-22-counting-money.webp"
+   },
+   {
+    "ar": "عرض منتج",
+    "beat": "offer / demo",
+    "emotion": "pride",
+    "id": "holding-product",
+    "n": 23,
+    "pair": "curious 36",
+    "file": "sami/pose-23-holding-product.webp"
+   },
+   {
+    "ar": "موافقة",
+    "beat": "yes beat",
+    "emotion": "approval",
+    "id": "thumbs-up",
+    "n": 24,
+    "pair": "celebrating 8",
+    "file": "sami/pose-24-thumbs-up.webp"
+   },
+   {
+    "ar": "رفض",
+    "beat": "no / wrong way",
+    "emotion": "disapproval",
+    "id": "thumbs-down",
+    "n": 25,
+    "pair": "sad 10",
+    "file": "sami/pose-25-thumbs-down.webp"
+   },
+   {
+    "ar": "مشي",
+    "beat": "journey",
+    "emotion": "progress",
+    "id": "walking",
+    "n": 26,
+    "pair": "walking 26",
+    "file": "sami/pose-26-walking.webp"
+   },
+   {
+    "ar": "جري واستعجال",
+    "beat": "chase / deadline",
+    "emotion": "urgency",
+    "id": "running-hurrying",
+    "n": 27,
+    "pair": "tired 29",
+    "file": "sami/pose-27-running-hurrying.webp"
+   },
+   {
+    "ar": "تسلق ومجهود",
+    "beat": "struggle climb",
+    "emotion": "effort",
+    "id": "climbing-effort",
+    "n": 28,
+    "pair": "determined 30",
+    "file": "sami/pose-28-climbing-effort.webp"
+   },
+   {
+    "ar": "تعب وإرهاق",
+    "beat": "burnout",
+    "emotion": "exhaustion",
+    "id": "tired-exhausted",
+    "n": 29,
+    "pair": "grateful 31",
+    "file": "sami/pose-29-tired-exhausted.webp"
+   },
+   {
+    "ar": "عزيمة وتركيز",
+    "beat": "decision",
+    "emotion": "resolve",
+    "id": "determined-focused",
+    "n": 30,
+    "pair": "climbing 28",
+    "file": "sami/pose-30-determined-focused.webp"
+   },
+   {
+    "ar": "امتنان ودعاء",
+    "beat": "values / calm",
+    "emotion": "gratitude",
+    "id": "grateful-prayer",
+    "n": 31,
+    "pair": "confident 13",
+    "file": "sami/pose-31-grateful-prayer.webp"
+   },
+   {
+    "ar": "ضحك",
+    "beat": "relief / rapport",
+    "emotion": "humor joy",
+    "id": "laughing",
+    "n": 32,
+    "pair": "laughing 32",
+    "file": "sami/pose-32-laughing.webp"
+   },
+   {
+    "ar": "قلق",
+    "beat": "risk / fear",
+    "emotion": "anxiety",
+    "id": "worried-anxious",
+    "n": 33,
+    "pair": "negotiating 17",
+    "file": "sami/pose-33-worried-anxious.webp"
+   },
+   {
+    "ar": "شك",
+    "beat": "trust gap",
+    "emotion": "doubt",
+    "id": "suspicious-doubting",
+    "n": 34,
+    "pair": "pointing chart 3",
+    "file": "sami/pose-34-suspicious-doubting.webp"
+   },
+   {
+    "ar": "ملل",
+    "beat": "wrong way / waiting",
+    "emotion": "boredom",
+    "id": "bored-yawning",
+    "n": 35,
+    "pair": "idea 5",
+    "file": "sami/pose-35-bored-yawning.webp"
+   },
+   {
+    "ar": "فضول",
+    "beat": "hook question",
+    "emotion": "curiosity",
+    "id": "curious-leaning-in",
+    "n": 36,
+    "pair": "explaining 2",
+    "file": "sami/pose-36-curious-leaning-in.webp"
+   },
+   {
+    "ar": "تدريس",
+    "beat": "teaching chapter",
+    "emotion": "mastery",
+    "id": "teaching-pointer",
+    "n": 37,
+    "pair": "writing 21",
+    "file": "sami/pose-37-teaching-pointer.webp"
+   },
+   {
+    "ar": "عرض موبايل",
+    "beat": "demo / social proof",
+    "emotion": "proof sharing",
+    "id": "phone-showing-screen",
+    "n": 38,
+    "pair": "surprised 6",
+    "file": "sami/pose-38-phone-showing-screen.webp"
+   },
+   {
+    "ar": "شكر وانحناء",
+    "beat": "gratitude close",
+    "emotion": "thanks",
+    "id": "bowing-thanking",
+    "n": 39,
+    "pair": "welcome 1",
+    "file": "sami/pose-39-bowing-thanking.webp"
+   },
+   {
+    "ar": "وضع البطل الختامي",
+    "beat": "finale / poster",
+    "emotion": "triumphant certainty",
+    "id": "hero-final",
+    "n": 40,
+    "pair": "hero 40",
+    "file": "sami/pose-40-hero-final.webp"
+   }
+  ],
+  "leila": [
+   {
+    "ar": "ترحيب وتقديم",
+    "beat": "hook / opening",
+    "emotion": "warm confidence",
+    "id": "welcome-presenting",
+    "n": 1,
+    "pair": "same pose, eye contact",
+    "file": "leila/pose-01-welcome-presenting.webp"
+   },
+   {
+    "ar": "شرح بإيدين مفتوحة",
+    "beat": "mechanism / teaching",
+    "emotion": "clarity",
+    "id": "explaining-open-hands",
+    "n": 2,
+    "pair": "listener 15",
+    "file": "leila/pose-02-explaining-open-hands.webp"
+   },
+   {
+    "ar": "إشارة لشارت",
+    "beat": "proof / numbers",
+    "emotion": "evidence",
+    "id": "pointing-at-chart",
+    "n": 3,
+    "pair": "curious 36",
+    "file": "leila/pose-03-pointing-at-chart.webp"
+   },
+   {
+    "ar": "تفكير",
+    "beat": "discovery / decision",
+    "emotion": "consideration",
+    "id": "thinking",
+    "n": 4,
+    "pair": "explaining 2",
+    "file": "leila/pose-04-thinking.webp"
+   },
+   {
+    "ar": "لحظة فكرة",
+    "beat": "turning point",
+    "emotion": "delight insight",
+    "id": "idea-eureka",
+    "n": 5,
+    "pair": "surprised 6",
+    "file": "leila/pose-05-idea-eureka.webp"
+   },
+   {
+    "ar": "اندهاش",
+    "beat": "hook / reveal",
+    "emotion": "surprise",
+    "id": "surprised",
+    "n": 6,
+    "pair": "idea 5",
+    "file": "leila/pose-06-surprised.webp"
+   },
+   {
+    "ar": "صدمة",
+    "beat": "problem stakes",
+    "emotion": "shock",
+    "id": "shocked",
+    "n": 7,
+    "pair": "worried 33",
+    "file": "leila/pose-07-shocked.webp"
+   },
+   {
+    "ar": "احتفال",
+    "beat": "payoff / close",
+    "emotion": "joy",
+    "id": "celebrating-arms-up",
+    "n": 8,
+    "pair": "same pose",
+    "file": "leila/pose-08-celebrating-arms-up.webp"
+   },
+   {
+    "ar": "نصر",
+    "beat": "win beat",
+    "emotion": "triumph",
+    "id": "fist-pump-victory",
+    "n": 9,
+    "pair": "celebrating 8",
+    "file": "leila/pose-09-fist-pump-victory.webp"
+   },
+   {
+    "ar": "حزن وهزيمة",
+    "beat": "problem / loss",
+    "emotion": "defeat",
+    "id": "sad-defeated",
+    "n": 10,
+    "pair": "stop-hand 16",
+    "file": "leila/pose-10-sad-defeated.webp"
+   },
+   {
+    "ar": "رفض وندم",
+    "beat": "failed attempt",
+    "emotion": "rejection",
+    "id": "facepalm-rejected",
+    "n": 11,
+    "pair": "sad 10",
+    "file": "leila/pose-11-facepalm-rejected.webp"
+   },
+   {
+    "ar": "غضب مكتوم",
+    "beat": "conflict",
+    "emotion": "anger held",
+    "id": "suppressed-anger",
+    "n": 12,
+    "pair": "negotiating 17",
+    "file": "leila/pose-12-suppressed-anger.webp"
+   },
+   {
+    "ar": "ثقة",
+    "beat": "authority / close",
+    "emotion": "certainty",
+    "id": "confident-stance",
+    "n": 13,
+    "pair": "suspicious 34",
+    "file": "leila/pose-13-confident-stance.webp"
+   },
+   {
+    "ar": "حيرة وسؤال",
+    "beat": "objection / question",
+    "emotion": "uncertainty",
+    "id": "shrugging-questioning",
+    "n": 14,
+    "pair": "explaining 2",
+    "file": "leila/pose-14-shrugging-questioning.webp"
+   },
+   {
+    "ar": "إنصات",
+    "beat": "discovery",
+    "emotion": "attention",
+    "id": "listening-intently",
+    "n": 15,
+    "pair": "explaining 2",
+    "file": "leila/pose-15-listening-intently.webp"
+   },
+   {
+    "ar": "اعتراض ووقف",
+    "beat": "objection",
+    "emotion": "resistance",
+    "id": "stop-hand-objection",
+    "n": 16,
+    "pair": "negotiating 17",
+    "file": "leila/pose-16-stop-hand-objection.webp"
+   },
+   {
+    "ar": "تفاوض وتهدئة",
+    "beat": "objection loop",
+    "emotion": "calm control",
+    "id": "negotiating-calming",
+    "n": 17,
+    "pair": "stop-hand 16",
+    "file": "leila/pose-17-negotiating-calming.webp"
+   },
+   {
+    "ar": "مصافحة واتفاق",
+    "beat": "close",
+    "emotion": "agreement",
+    "id": "handshake-ready",
+    "n": 18,
+    "pair": "mirror handshake 18",
+    "file": "leila/pose-18-handshake-ready.webp"
+   },
+   {
+    "ar": "مكالمة",
+    "beat": "sales call",
+    "emotion": "engaged",
+    "id": "phone-call",
+    "n": 19,
+    "pair": "listening 15",
+    "file": "leila/pose-19-phone-call.webp"
+   },
+   {
+    "ar": "شغل على لابتوب",
+    "beat": "work / system",
+    "emotion": "productive",
+    "id": "laptop-working",
+    "n": 20,
+    "pair": "writing 21",
+    "file": "leila/pose-20-laptop-working.webp"
+   },
+   {
+    "ar": "كتابة ملاحظات",
+    "beat": "discovery notes",
+    "emotion": "diligence",
+    "id": "writing-notes",
+    "n": 21,
+    "pair": "laptop 20",
+    "file": "leila/pose-21-writing-notes.webp"
+   },
+   {
+    "ar": "عدّ فلوس وقيمة",
+    "beat": "price / offer",
+    "emotion": "value",
+    "id": "counting-money",
+    "n": 22,
+    "pair": "suspicious 34",
+    "file": "leila/pose-22-counting-money.webp"
+   },
+   {
+    "ar": "عرض منتج",
+    "beat": "offer / demo",
+    "emotion": "pride",
+    "id": "holding-product",
+    "n": 23,
+    "pair": "curious 36",
+    "file": "leila/pose-23-holding-product.webp"
+   },
+   {
+    "ar": "موافقة",
+    "beat": "yes beat",
+    "emotion": "approval",
+    "id": "thumbs-up",
+    "n": 24,
+    "pair": "celebrating 8",
+    "file": "leila/pose-24-thumbs-up.webp"
+   },
+   {
+    "ar": "رفض",
+    "beat": "no / wrong way",
+    "emotion": "disapproval",
+    "id": "thumbs-down",
+    "n": 25,
+    "pair": "sad 10",
+    "file": "leila/pose-25-thumbs-down.webp"
+   },
+   {
+    "ar": "مشي",
+    "beat": "journey",
+    "emotion": "progress",
+    "id": "walking",
+    "n": 26,
+    "pair": "walking 26",
+    "file": "leila/pose-26-walking.webp"
+   },
+   {
+    "ar": "جري واستعجال",
+    "beat": "chase / deadline",
+    "emotion": "urgency",
+    "id": "running-hurrying",
+    "n": 27,
+    "pair": "tired 29",
+    "file": "leila/pose-27-running-hurrying.webp"
+   },
+   {
+    "ar": "تسلق ومجهود",
+    "beat": "struggle climb",
+    "emotion": "effort",
+    "id": "climbing-effort",
+    "n": 28,
+    "pair": "determined 30",
+    "file": "leila/pose-28-climbing-effort.webp"
+   },
+   {
+    "ar": "تعب وإرهاق",
+    "beat": "burnout",
+    "emotion": "exhaustion",
+    "id": "tired-exhausted",
+    "n": 29,
+    "pair": "grateful 31",
+    "file": "leila/pose-29-tired-exhausted.webp"
+   },
+   {
+    "ar": "عزيمة وتركيز",
+    "beat": "decision",
+    "emotion": "resolve",
+    "id": "determined-focused",
+    "n": 30,
+    "pair": "climbing 28",
+    "file": "leila/pose-30-determined-focused.webp"
+   },
+   {
+    "ar": "امتنان ودعاء",
+    "beat": "values / calm",
+    "emotion": "gratitude",
+    "id": "grateful-prayer",
+    "n": 31,
+    "pair": "confident 13",
+    "file": "leila/pose-31-grateful-prayer.webp"
+   },
+   {
+    "ar": "ضحك",
+    "beat": "relief / rapport",
+    "emotion": "humor joy",
+    "id": "laughing",
+    "n": 32,
+    "pair": "laughing 32",
+    "file": "leila/pose-32-laughing.webp"
+   },
+   {
+    "ar": "قلق",
+    "beat": "risk / fear",
+    "emotion": "anxiety",
+    "id": "worried-anxious",
+    "n": 33,
+    "pair": "negotiating 17",
+    "file": "leila/pose-33-worried-anxious.webp"
+   },
+   {
+    "ar": "شك",
+    "beat": "trust gap",
+    "emotion": "doubt",
+    "id": "suspicious-doubting",
+    "n": 34,
+    "pair": "pointing chart 3",
+    "file": "leila/pose-34-suspicious-doubting.webp"
+   },
+   {
+    "ar": "ملل",
+    "beat": "wrong way / waiting",
+    "emotion": "boredom",
+    "id": "bored-yawning",
+    "n": 35,
+    "pair": "idea 5",
+    "file": "leila/pose-35-bored-yawning.webp"
+   },
+   {
+    "ar": "فضول",
+    "beat": "hook question",
+    "emotion": "curiosity",
+    "id": "curious-leaning-in",
+    "n": 36,
+    "pair": "explaining 2",
+    "file": "leila/pose-36-curious-leaning-in.webp"
+   },
+   {
+    "ar": "تدريس",
+    "beat": "teaching chapter",
+    "emotion": "mastery",
+    "id": "teaching-pointer",
+    "n": 37,
+    "pair": "writing 21",
+    "file": "leila/pose-37-teaching-pointer.webp"
+   },
+   {
+    "ar": "عرض موبايل",
+    "beat": "demo / social proof",
+    "emotion": "proof sharing",
+    "id": "phone-showing-screen",
+    "n": 38,
+    "pair": "surprised 6",
+    "file": "leila/pose-38-phone-showing-screen.webp"
+   },
+   {
+    "ar": "شكر وانحناء",
+    "beat": "gratitude close",
+    "emotion": "thanks",
+    "id": "bowing-thanking",
+    "n": 39,
+    "pair": "welcome 1",
+    "file": "leila/pose-39-bowing-thanking.webp"
+   },
+   {
+    "ar": "وضع البطل الختامي",
+    "beat": "finale / poster",
+    "emotion": "triumphant certainty",
+    "id": "hero-final",
+    "n": 40,
+    "pair": "hero 40",
+    "file": "leila/pose-40-hero-final.webp"
+   }
+  ]
+ }
+}

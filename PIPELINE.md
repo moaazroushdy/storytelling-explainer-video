@@ -126,3 +126,23 @@ Accessibility/localization, asset provenance ledger, incremental render/cache wi
 
 ## Fine-Arts Character Drawing addition (Skill 32, character-art QC gate) — Character Drawing wiring (2026-12-17)
 Skill: `skills/32-fine-arts-character-drawing/SKILL.md` — user conditional order ("ولو طلعت حلوة حطها فى البايبلاين بتاع كل الفيديو ريبوز واعمل كومييت"), condition MET: v3 character art passed the beauty rubric (Sami avg ~8.8, Leila ~8.9; appeal/anatomy/silhouette/expression/color/consistency all ≥8). **Character-art QC gate — mandatory whenever a film/explainer has drawn or generated characters, before render/publish:** the character sheet is scored on the beauty rubric (appeal / anatomy / silhouette / expression / color / consistency), **avg ≥8 and no axis <7**, else regenerate/rework — no publish below the bar. **Kindergarten Figure ban:** crude code-drawn figures are banned as final art; generated/painted art at the beauty bar is mandatory (code may composite, rig and animate approved art, never originate final character drawing below the bar). Never lowers existing rules.
+
+## Pose library + wardrobe + owner feedback + sound/emotion (2026-12-17)
+- **Pre-flight:** read `docs/OWNER-FEEDBACK-LEDGER.md` (20 dated owner
+  corrections, each wired to its skill/gate) and run its "right first
+  time" checklist before scripting. New owner feedback is appended to
+  the ledger AND wired into its skill in the same commit.
+- **Pose library (Skill 32 §10):** every recurring character has a
+  40-pose mirrored emotion library; storyboard declares character +
+  pose number per beat (emotion arc → pose map), render composites
+  catalog cutouts. Reference: `assets/characters/sami-leila/`
+  (Sami 40 + Leila 40, catalog.json, POSE_LIBRARY.md, contact sheet).
+- **Wardrobe (Skill 32 §11):** smart-casual professional elegant
+  default, one wardrobe lock per character, recorded in catalog.
+- **Transition sounds (Skill 33):** SFX event ledger per scene,
+  ambience/weather matched to visuals (rain visible = rain audible),
+  foley, ducking under voice, silence as design, CC0 provenance;
+  QC gate in §8.
+- **Emotional speech (Skill 34):** per-line emotion direction sheet,
+  voice reacts to on-screen events, emphasis lands on visual beat,
+  casting matches character; audio-only + muted-visual QC tests.

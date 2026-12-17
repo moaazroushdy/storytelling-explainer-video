@@ -659,3 +659,117 @@ only from rendered art in hand.
   Arabic still fails.
 - Report scores as a table per character with the evidence frame names;
   never report a bare average.
+
+---
+
+## 10. Pose library — مكتبة الأوضاع (40-pose standard, user order 2026-12-17)
+
+**Rule:** every recurring character in explainer/sales films gets a
+**40-pose library** before production, mirrored across cast mates so
+dialogue scenes pair pose-to-pose. Story beats select poses from the
+catalog; nobody re-draws a character per scene, and no scene invents a
+pose the library already covers. Reference implementation: Sami + Leila
+80-pose library in the explainer repo
+`assets/characters/sami-leila/` (catalog.json + POSE_LIBRARY.md).
+
+### 10.1 Emotion matrix (40, fixed order)
+1 welcome-presenting · 2 explaining-open-hands · 3 pointing-at-chart ·
+4 thinking · 5 idea-eureka · 6 surprised · 7 shocked ·
+8 celebrating-arms-up · 9 fist-pump-victory · 10 sad-defeated ·
+11 facepalm-rejected · 12 suppressed-anger · 13 confident-stance ·
+14 shrugging-questioning · 15 listening-intently ·
+16 stop-hand-objection · 17 negotiating-calming · 18 handshake-ready ·
+19 phone-call · 20 laptop-working · 21 writing-notes ·
+22 counting-money · 23 holding-product · 24 thumbs-up ·
+25 thumbs-down · 26 walking · 27 running-hurrying ·
+28 climbing-effort · 29 tired-exhausted · 30 determined-focused ·
+31 grateful-prayer · 32 laughing · 33 worried-anxious ·
+34 suspicious-doubting · 35 bored-yawning · 36 curious-leaning-in ·
+37 teaching-pointer · 38 phone-showing-screen · 39 bowing-thanking ·
+40 hero-final.
+Coverage logic: hook (1,6,36) → problem (7,10,11,25,33,35) →
+discovery (4,15,21) → objection (14,16,34) → mechanism/teaching
+(2,3,37,38) → proof/value (22,23) → effort arc (26,27,28,29,30) →
+close (13,17,18,24) → payoff (5,8,9,32,39,40) → values/calm (31).
+A story emotion with no pose = extend the matrix in the catalog first,
+generate the pose, then shoot — never fake it with a wrong pose.
+
+### 10.2 Generation protocol
+- Sheets of 8 (4×2 grid), 5 sheets per character, exact pose order in
+  the prompt; character sheet + one approved pose passed as reference
+  on every call (same face/outfit/style lock, §5.3).
+- Plain solid background, no text/numbers in art, full body
+  head-to-shoes in every cell, generous cell margins so slicing never
+  amputates hands/props.
+- View every sheet before slicing: 8 figures, identity consistent,
+  anatomy/hands/faces pass §7, poses match the matrix order.
+  Regenerate failed sheets (max 2 retries, then change reference/pose
+  wording per §7 — identical failing prompt repetition is banned).
+
+### 10.3 Slicing & files
+- Slice grid cells, remove background to transparency (flood/white-key
+  with feathered edge; check white clothing survives — key from edges,
+  never global white deletion), trim to content, normalize height
+  ~1000px, export WebP (PNG fallback) named
+  `<character>/pose-NN-<id>.webp`.
+- Catalog is mandatory: `catalog.json` + `POSE_LIBRARY.md` mapping
+  pose → emotion → story beat → pairing suggestion. An uncatalogued
+  pose does not exist for production.
+- Contact sheet of all poses (numbered) ships with the library;
+  audit count line-by-line (40 per character) before commit.
+
+### 10.4 Use in production
+- Storyboard stage: every beat declares character + pose number from
+  the catalog (emotion arc → pose map); render stage composites
+  library cutouts with layered motion (entrance, bob/breathing,
+  pose-swap on narration beat, camera travel) per
+  closa-layers-character-motion — motion sells life, library sells
+  identity.
+- Pairing: dialogue = mirrored numbers or catalog pair column
+  (explaining 2 ↔ listening 15, stop-hand 16 ↔ negotiating 17,
+  handshake 18 ↔ 18 mirrored).
+- New recurring character = new 40-pose library passing §9 rubric
+  before first film; one-off characters still need sheet + rubric.
+
+---
+
+## 11. Wardrobe standard — كاجول بروفيشنال أنيق (user order 2026-12-17)
+
+**Default for explainer/sales characters: smart-casual, professional,
+a bit elegant** («اللبس يبقى كاجول وبروفيشنل وانيق شوية»). The viewer
+must read "successful, approachable, polished" in one glance.
+
+### 11.1 Rules
+- **Fit first:** tailored but relaxed — blazer open over shirt/knit,
+  clean trousers, elegant shoes (man); elegant dress or blouse +
+  trousers/skirt, tasteful accessories, polished heels/flats (woman).
+  Clothes follow the body construction (§1), folds at real tension
+  points, never painted-on tubes.
+- **Casual ≠ sloppy:** no hoodies/sweats/sneakers-as-default, no
+  wrinkled/oversized streetwear; **professional ≠ stiff:** no
+  suit-and-tie boardroom armor unless the story is literally about
+  that world; **elegant = one signature accent** (pocket square, gold
+  belt/earrings, watch) — one, not five.
+- **Color coordination:** outfit colors come from the film palette
+  (§4.3), cast mates complement (e.g. teal blazer ↔ coral dress),
+  skin/hair contrast checked at 168px; avoid colors that key out
+  against planned backgrounds (white outfit on white sheet = slicing
+  pain; if needed, sheet background changes, outfit does not).
+- **Fabric reads:** matte wool/linen/crepe with soft fold shading;
+  avoid plastic shine, avoid busy patterns that moiré at video scale.
+- **Accessories consistent:** same watch/earrings/belt/shoes in every
+  pose; accessories are identity, not decoration.
+- **Avoid:** costume-y outfits, logos/brands, garbled text on clothes,
+  seasonal extremes unless story-locked, outfit changes mid-library.
+
+### 11.2 Wardrobe lock (one outfit per character per library)
+Recorded in the character sheet + catalog, pasted verbatim into every
+generation prompt:
+> WARDROBE LOCK — Sami: teal tailored blazer worn open, white shirt
+> open collar no tie, coral pocket square, navy slim trousers, brown
+> belt, brown elegant shoes. Leila: coral wrap dress knee length,
+> thin gold belt, gold drop earrings, nude elegant heels. Smart-
+> casual, professional, a bit elegant; same outfit in every pose.
+New character = new wardrobe lock written before first generation,
+outfit sheet (front + detail swatches) approved with the character
+sheet under §9 rubric (color axis includes wardrobe).
