@@ -40,3 +40,6 @@ Brief → Problem Story → Script → Storyboard → Voice → Render → Prese
 - `repo-launch-video/` — فيديو إطلاق ريبو.
 وكمان `scripts/` (أدوات فحص/كونتاكت شيت — تتراجع قبل أي تشغيل)،
 و`showcase.html`/`showcase.gif`، و`.claude-plugin/`.
+
+## Roblox Story System (added 2026-12-17)
+Skill: `skills/roblox-story-system/SKILL.md` — channel brand kit + 4-niche formula library (In This Town / Huss Huss Huss / Stand / Karma), uniqueness engine, idea-prompt and upload-package rules. Pipeline: idea (niche+uniqueness gate) -> script (hook sentence 1, <=4 characters/places, seeable beats) -> packaging (5 counted titles, pinned comment) -> publish checklist. Gate additions never lower existing rules: hook <=3s, rule visible Frame 0, twist/callback ending, no "Roblox" in name/handle/logo.
