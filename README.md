@@ -46,6 +46,9 @@ Brief → Problem Story → Script → Storyboard → Voice → Render → Prese
 14. **محرك فيرال (18):** هوك بصري، mechanism، share trigger، سكور مسجل — بلا وعود.
 15. **كتابة أوضح (19):** محسوس قبل مجرد، قطع 15%، إعادة حكي.
 16. **رسم حديث (20):** silhouette، Flat 2.0، شخصيات ببصمة ثابتة.
+17. **خريطة أدوات (22):** من كتالوج awesome-claude-video-skills
+    (708 إدراجًا): اختيار بالوظيفة والترخيص لا النجوم، شكل خاص
+    لا افتراضي، حدث مربوط بكلمة منطوقة.
 
 ## مهارات مدمجة من iart-ai/explainer-video-skills (2026-12-17)
 اتنسخت بالكامل (29 ملف) من https://github.com/iart-ai/explainer-video-skills
