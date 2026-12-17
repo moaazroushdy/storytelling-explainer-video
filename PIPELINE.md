@@ -16,7 +16,9 @@ Skills: `skills/01-problem-story` + `skills/16-viral-opening-problem-trust`
 المشكلة في جملة واحدة بعد أول 15–20 ثانية، وإلا إعادة كتابة.
 
 ## 2. Script — سكربت للأذن
-Skills: `skills/02-script-voice-first` + `skills/16-viral-opening-problem-trust`.
+Skills: `skills/02-script-voice-first` + `skills/16-viral-opening-problem-trust` +
+`skills/19-writing-clarity-voice` + `skills/18-viral-explainer-engine`
+(هوك بصري، open loop، mechanism تقدم، share trigger مسمى، سكور ≥14/20).
 بيتات: Hook → Tension → Misconception → Trust Proof → Mechanism
 (3 خطوات) → Proof → Human decision → Callback → Slogan. جمل قصيرة،
 But/Therefore، رقم واحد في الجملة. اقرأ بصوت عالٍ؛ اللي يتعثر في
@@ -30,7 +32,10 @@ But/Therefore، رقم واحد في الجملة. اقرأ بصوت عالٍ؛ 
 ## 3. Storyboard — مسرح طبقات لكل جملة
 Skills: `skills/03-visual-metaphor-storyboard` +
 `skills/09-layered-motion-design` + `skills/11-shapes-icons-visual-language` +
-`skills/14-bright-color-font-system` + `skills/15-character-animation-craft`
+`skills/14-bright-color-font-system` + `skills/17-delightful-professional-color`
+(60-30-10، هارموني واحدة، color script، grayscale+168px) +
+`skills/20-modern-illustration-characters` (silhouette، Flat 2.0، عائلة بصرية واحدة) +
+`skills/15-character-animation-craft`
 (أي شخصية تظهر/تتحرك: character sheet وسيلويت وrig وانفعالات تُمثَّل
 لا تقفز، squash/stretch وanticipation ومشية بلا انزلاق قدم).
 كل بيت: 5 طبقات (خلفية حية/مسرح/عناصر/توكن/واجهة)، دخول مستقل متدرج،
@@ -74,7 +79,11 @@ Skill: `skills/08-qc-gates`. فريمات، صوت، عربي، أرقام بم�
 مش كلها مربعات (11)**، **دفتر أحداث وأكبر فجوة ≤2s (12)**،
 **transcribe-back مصري (13)**، **تباين ألوان مقاس (14)**،
 **Motion QC: شريط فريمات كل ثانيتين + قياس فرق فريمات، أي سكون
->2s = FAIL**، **فتحة/مشكلة/ثقة (16): فتحة ≤5s سؤال/قصة بتوقيت
+>2s = FAIL**، **ألوان (17): 60-30-10 وبطل واحد وcolor script وgrayscale/168px**،
+**فيرال (18): هوك بصري وmechanism وshare trigger وسكور ≥14/20 مسجل**،
+**كتابة (19): قراءة بصوت عالٍ وقطع 15% وإعادة حكي**،
+**رسم (20): silhouette وخط/ظل موحد وتصغير ناجح**،
+**فتحة/مشكلة/ثقة (16): فتحة ≤5s سؤال/قصة بتوقيت
 الصوت الفعلي، اختبار وضوح المشكلة ناجح، دليلان ثقة قبل ادعاء
 الحل، سكور 16 ≥10/14 مسجل قبل النشر**. لا تسليم من سكرين شوت واحدة.
 
