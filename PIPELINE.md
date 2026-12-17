@@ -18,7 +18,9 @@ Callback → Slogan. جمل قصيرة، But/Therefore، رقم واحد في ا
 ## 3. Storyboard — مسرح طبقات لكل جملة
 Skills: `skills/03-visual-metaphor-storyboard` +
 `skills/09-layered-motion-design` + `skills/11-shapes-icons-visual-language` +
-`skills/14-bright-color-font-system`.
+`skills/14-bright-color-font-system` + `skills/15-character-animation-craft`
+(أي شخصية تظهر/تتحرك: character sheet وسيلويت وrig وانفعالات تُمثَّل
+لا تقفز، squash/stretch وanticipation ومشية بلا انزلاق قدم).
 كل بيت: 5 طبقات (خلفية حية/مسرح/عناصر/توكن/واجهة)، دخول مستقل متدرج،
 حركة كاميرا (zoom/pan يتبع التوكن)، حدث بصري كل 1–2 ثانية.
 **ممنوع مشهد ثابت > ثانيتين، وKen Burns لوحده مش أنيميشن.**
