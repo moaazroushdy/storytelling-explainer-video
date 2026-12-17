@@ -1,5 +1,8 @@
 # PIPELINE — من الفكرة لفيديو شرح بالحكاية
 
+## -1. Trend Idea Mining — قبل البريف والسكربت
+Skill: `skills/30-trend-idea-mining`. Trend Brief بمصدرين (رسمي منصة + خارجي) وسكور ≥6/8 قبل أي سكربت.
+
 ## 0. Brief (5 دقائق)
 جمهور واحد، ألم واحد، نتيجة واحدة، مدة مستهدفة، منصة، CTA واحد.
 املأ `templates/brief.md`. لو البريف مش واضح، اسأل سؤال واحد بس.
@@ -114,3 +117,6 @@ MP4 + SRT + سكربت + دفاتر أحداث + برزنتيشن + تقرير Q
 - **إعلان:** منتج بطل بمقياس طبيعي، امتثال، CTA واحد، 26/27.
 - **وثائقي:** مصادر وأرشيف مرخص، خط زمني، 23/28.
 لا تخصص يخفض أي بوابة مشتركة (حركة/نص/عربي/حقوق/QC).
+
+## Deep-audit addition (Skill 29)
+Accessibility/localization, asset provenance ledger, incremental render/cache with time-cost record, proof gallery, scene-level analytics. QC gate 15 in `skills/29-accessibility-provenance-incremental`. Evidence: `research/deep-audit-708.md` + CSV (713 unique repos, README fetched 713/713).
