@@ -27,3 +27,16 @@ Brief → Problem Story → Script → Storyboard → Voice → Render → Prese
 6. أرقام وحقائق بمصدر؛ المجهول يتقال مجهول. لا وعود فيرال مضمونة.
 7. **لا مشهد ثابت > ثانيتين.** كل مشهد طبقات حية وكاميرا بتسافر وعناصر بتتبني؛
    سلايد ثابت + صوت = مرفوض مهما كان التصميم حلو (درس رفض فيديو كافكا v1).
+
+## مهارات مدمجة من iart-ai/explainer-video-skills (2026-12-17)
+اتنسخت بالكامل (29 ملف) من https://github.com/iart-ai/explainer-video-skills
+بترخيص MIT (© 2026 iart.ai) — النص الكامل والـREADME الأصلي في
+`vendor/iart-ai-explainer-video-skills/`. المهارات الستة في `skills/`:
+- `explainer-video/` — فيديو شرح من سكربت لشاشة.
+- `diagram-animation/` — أنيميشن دياجرام وشارتات.
+- `isometric-animation/` — أنيميشن أيزومتريك.
+- `whiteboard-animation/` — أنيميشن وايت بورد (رسم بيتبني).
+- `wrapped-video/` — فيديوهات Wrapped/ملخصات.
+- `repo-launch-video/` — فيديو إطلاق ريبو.
+وكمان `scripts/` (أدوات فحص/كونتاكت شيت — تتراجع قبل أي تشغيل)،
+و`showcase.html`/`showcase.gif`، و`.claude-plugin/`.
