@@ -53,3 +53,24 @@ decoration: what the eye sees, the ear must believe.
 - [ ] Transitions synced to cuts/beats, direction correct
 - [ ] Voice intelligible over beds (listen phone speaker + headphones)
 - [ ] Loudness measured, peaks clean, provenance recorded
+
+## Scene sound recipes (start points, adjust to picture)
+| Scene | Bed | Accents | Notes |
+|---|---|---|---|
+| Rain / sad street | rain loop, distant traffic | thunder after flash, wet footsteps, umbrella pop | rain intensity tracks visual density; duck −12dB under voice |
+| Sunny café | café murmur, cups | chair, spoon, door bell | warmth; no intelligible background speech |
+| Office / sales call | soft room tone | phone buzz, keyboard, paper, chair | call voice slightly band-limited vs narrator |
+| Market / street Egypt | street ambience, distant horns | footsteps, bag rustle | keep horns rare, never startle |
+| Garden / morning | birds, light wind | leaves, footsteps grass | hope/relief beats |
+| Night / reflection | crickets, low wind | breath, page turn | silence drops before verdict |
+| Diagram / numbers | none or soft hum | counter ticks, bar sweep, check ding | one accent per data event, ticks stop on landing |
+| Chapter transition | bed crossfade 0.5–1s | page turn or soft whoosh | direction matches camera travel |
+| Objection / tension | bed thins out | low riser, then silence 0.3s | firmness, never horror sting |
+| Agreement / close | warm bed returns | handshake cloth, soft chime, confetti pop | relief exhale from Skill 34 lands here |
+
+## Mix workflow
+1. Lay voice first, timed to picture. 2. Beds per scene, crossfaded.
+3. Foley/accents from SFX ledger on visual frames. 4. Duck beds/SFX
+under voice (sidechain or keyframed −10 to −14 dB). 5. Master
+−16 LUFS, TP ≤ −1 dBTP, check phone speaker: voice first, rain/
+ambience felt not competing. 6. Provenance ledger updated same commit.

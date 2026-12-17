@@ -50,3 +50,28 @@ lines only, never ship garbled (veto).
 - [ ] Anti-monotone: pace/pitch variance across lines, no flat run
       >3 lines at same intensity
 - [ ] Casting matches characters; pronunciation veto clear
+
+## Emotion palette (Egyptian explainer defaults)
+| Beat | Emotion | Pace/pitch | Body/pose pair (Skill 32 library) |
+|---|---|---|---|
+| Hook question | curiosity, lift | medium, rising end | surprised 6 / curious 36 |
+| Problem pain | empathy, weight | slower, lower | sad 10 / worried 33 |
+| Wrong belief | gentle challenge | firm, short pauses | suspicious 34 / stop-hand 16 |
+| Discovery | wonder | lift on reveal word | idea 5 / explaining 2 |
+| Mechanism | clear confidence | steady, lists accelerate | pointing 3 / teaching 37 |
+| Objection | calm firmness | slower, falling close | negotiating 17 / listening 15 |
+| Proof | quiet pride | measured, number separated | counting 22 / confident 13 |
+| Relief/agreement | warmth, audible smile | softer, exhale | handshake 18 / grateful 31 |
+| Close/CTA | triumph, invitation | slow fall, pause before slogan | hero 40 / celebrating 8 |
+
+## Direction sheet example
+`العميل مش رافض.. | empathy→insight | 6→8 | slow, pause 0.4s |
+emphasis: رافض | reacts to: objection card lands, pose 16→17`
+One sheet per film, saved with script; TTS prompts carry the emotion
+word + punctuation beats; human/Flow dialogue prompts quote the row.
+
+## Anti-monotone repairs
+Flat run detected → vary one lever per line (pace, pitch direction,
+pause, intensity), re-audition hardest+most emotional lines, never
+fix emotion by pitch-shifting (veto). Audio-only blind test must
+identify hook/problem/reveal/close emotions without picture.
