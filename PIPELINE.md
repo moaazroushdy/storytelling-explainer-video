@@ -15,9 +15,11 @@ Misconception → Mechanism (3 خطوات) → Proof → Human decision →
 Callback → Slogan. جمل قصيرة، But/Therefore، رقم واحد في الجملة.
 اقرأ بصوت عالٍ؛ اللي يتعثر في اللسان يتعاد كتابته.
 
-## 3. Storyboard — صورة لكل جملة
-Skill: `skills/03-visual-metaphor-storyboard`. كل بيت: صورة واحدة،
-حركة واحدة، نص شاشة ≤ 5 كلمات. استعارة بصرية ثابتة طول الفيديو.
+## 3. Storyboard — مسرح طبقات لكل جملة
+Skills: `skills/03-visual-metaphor-storyboard` + `skills/09-layered-motion-design`.
+كل بيت: 5 طبقات (خلفية حية/مسرح/عناصر/توكن/واجهة)، دخول مستقل متدرج،
+حركة كاميرا (zoom/pan يتبع التوكن)، حدث بصري كل 1–2 ثانية.
+**ممنوع مشهد ثابت > ثانيتين، وKen Burns لوحده مش أنيميشن.**
 
 ## 4. Voice — الصوت الذهبي المصري
 Skills: `skills/04-egyptian-golden-announcer-voice` +
@@ -26,7 +28,7 @@ Skills: `skills/04-egyptian-golden-announcer-voice` +
 موسيقى افتراضيًا لو العميل طلب.
 
 ## 5. Render — محرك حسب الشكل
-Skill: `skills/06-render-engines`. HTML/Remotion للحركة والبيانات،
+Skills: `skills/06-render-engines` + `skills/09-layered-motion-design` (إلزامي). HTML/Remotion للحركة والبيانات،
 Manim للرياضيات، Motion Canvas للرسوم المتزامنة مع الصوت، FFmpeg
 للتجميع والكابشن. توقيت المشاهد من الصوت الفعلي.
 
@@ -36,7 +38,7 @@ Skill: `skills/07-presentation-twin`. نفس القصة شرائح بسيطة:
 
 ## 7. QC Gates — بوابات الجودة
 Skill: `skills/08-qc-gates`. فريمات، صوت، عربي، أرقام بمصادر،
-موبايل وديسكتوب، كابشن في المنطقة الآمنة. لا تسليم من سكرين شوت واحدة.
+موبايل وديسكتوب، كابشن في المنطقة الآمنة، **Motion QC: شريط فريمات كل ثانيتين + قياس فرق فريمات، أي سكون >2s = FAIL**. لا تسليم من سكرين شوت واحدة.
 
 ## التسليم
 MP4 + SRT + سكربت + برزنتيشن + تقرير QC قصير بالعربي:
