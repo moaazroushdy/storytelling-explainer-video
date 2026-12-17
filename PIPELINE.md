@@ -120,3 +120,6 @@ MP4 + SRT + سكربت + دفاتر أحداث + برزنتيشن + تقرير Q
 
 ## Deep-audit addition (Skill 29)
 Accessibility/localization, asset provenance ledger, incremental render/cache with time-cost record, proof gallery, scene-level analytics. QC gate 15 in `skills/29-accessibility-provenance-incremental`. Evidence: `research/deep-audit-708.md` + CSV (713 unique repos, README fetched 713/713).
+
+## File-level audit addition (Skill 31, QC gate 16)
+713 trees enumerated (297,165 files); 42,038 skill/pipeline/QC files fetched/read, 56 skipped >256KB. Adopted: texture/lighting restraint, sound mix/master chain, facial/gesture/gaze acting, proof-frame approval + cold-audience/silent/first-frame tests, publishing package (chapters/SEO/aspect variants), screen/code/map scene types, silence/jump-cut/speed-ramp rules, caption reading-speed, rights ledger, derivatives. Evidence: `research/file-level-audit-713.md`.
