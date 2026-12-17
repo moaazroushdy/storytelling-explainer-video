@@ -46,7 +46,9 @@ Brief → Problem Story → Script → Storyboard → Voice → Render → Prese
 14. **محرك فيرال (18):** هوك بصري، mechanism، share trigger، سكور مسجل — بلا وعود.
 15. **كتابة أوضح (19):** محسوس قبل مجرد، قطع 15%، إعادة حكي.
 16. **رسم حديث (20):** silhouette، Flat 2.0، شخصيات ببصمة ثابتة.
-17. **خريطة أدوات (22):** من كتالوج awesome-claude-video-skills
+17. **عمق وشخصية وستايل (23–25):** 2.5D/3D وكاميرا، continuity/rig، style bible وproof frame.
+18. **صوت ومونتاج ورندر (26–28):** SFX/beat sync، transcript editing، رندر حتمي وأمان/تراخيص.
+19. **خريطة أدوات (22):** من كتالوج awesome-claude-video-skills
     (708 إدراجًا): اختيار بالوظيفة والترخيص لا النجوم، شكل خاص
     لا افتراضي، حدث مربوط بكلمة منطوقة.
 

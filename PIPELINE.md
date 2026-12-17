@@ -30,7 +30,7 @@ But/Therefore، رقم واحد في الجملة. اقرأ بصوت عالٍ؛ 
 ندرة أو وعد مخترع = FAIL فوري.
 
 ## 3. Storyboard — مسرح طبقات لكل جملة
-Skills: `skills/03-visual-metaphor-storyboard` +
+Skills: `skills/03-visual-metaphor-storyboard` + `skills/23-3d-25d-depth-camera` + `skills/24-character-continuity-rig` + `skills/25-style-bible-proof-frame` +
 `skills/09-layered-motion-design` + `skills/11-shapes-icons-visual-language` +
 `skills/14-bright-color-font-system` + `skills/17-delightful-professional-color`
 (60-30-10، هارموني واحدة، color script، grayscale+168px) +
@@ -54,7 +54,7 @@ Skills: `skills/12-event-rhythm` + `skills/10-text-placement-safe-zones`.
 يتقصّ أو يلمس الحافة**.
 
 ## 5. Voice — الصوت الذهبي المصري
-Skills: `skills/04-egyptian-golden-announcer-voice` +
+Skills: `skills/04-egyptian-golden-announcer-voice` + `skills/26-audio-sfx-music-sync` + `skills/27-transcript-editing-captions` +
 `skills/05-arabic-pronunciation` + `skills/13-egyptian-dialect-pronunciation`.
 نصين: voice.txt منطوق وكابشن مقروء. لهجة مصرية طبيعية بمعجم 13
 (عايز/كده/دلوقتي/بيشتغل)، تشكيل انتقائي بأربع حالات بس، مصطلحات
@@ -77,7 +77,7 @@ Skill: `skills/07-presentation-twin`. نفس القصة شرائح بسيطة:
 نفس لوحة 14 وأشكال 11 ومناطق نص 10 (مقاسة على أبعاد الشريحة).
 
 ## 8. QC Gates — بوابات الجودة
-Skill: `skills/08-qc-gates`. فريمات، صوت، عربي، أرقام بمصادر،
+Skill: `skills/08-qc-gates` + `skills/28-deterministic-render-qc-security`. فريمات، صوت، عربي، أرقام بمصادر،
 موبايل وديسكتوب، **overlay مناطق آمنة لكل مشهد (10)**، **فحص أشكال
 مش كلها مربعات (11)**، **دفتر أحداث وأكبر فجوة ≤2s (12)**،
 **transcribe-back مصري (13)**، **تباين ألوان مقاس (14)**،
@@ -103,3 +103,14 @@ SEQUEL/REWORK/KILL/INCONCLUSIVE-SAMPLE.
 ## التسليم
 MP4 + SRT + سكربت + دفاتر أحداث + برزنتيشن + تقرير QC قصير بالعربي:
 إيه اتعمل، إيه اتقاس، وإيه لسه ناقص بصدق.
+
+
+## تخصصات البايبلاين (سكيلز مشتركة، بوابات متخصصة)
+- **برزنتيشن:** 07+10+25، فكرة/شريحة، متحدث يقود، لا ازدحام.
+- **ستيكمان/Shorts:** 09+12+15/24+18، هوك Frame0، حدث ≤2s، loop.
+- **Closa Studio:** هوية/شخصية ثابتة 24/25، بيع وثقة 16، عربي 04/05/13.
+- **محاضرات دينية:** مصدر موثق لكل نقل، وقار بصري، لا موسيقى عند الطلب،
+  كابشن دقيق، لا تمثيل يمس النص.
+- **إعلان:** منتج بطل بمقياس طبيعي، امتثال، CTA واحد، 26/27.
+- **وثائقي:** مصادر وأرشيف مرخص، خط زمني، 23/28.
+لا تخصص يخفض أي بوابة مشتركة (حركة/نص/عربي/حقوق/QC).
