@@ -10,9 +10,18 @@ Brief → Problem Story → Script → Storyboard → Voice → Render → Prese
 
 ## الخريطة
 - `PIPELINE.md` — البايبلاين الواحد من الفكرة للتسليم.
-- `skills/` — 9 سكيلز: قصة المشكلة، السكربت، الصورة، الصوت الذهبي،
+- `skills/` — 14 سكيل: قصة المشكلة، السكربت، الصورة، الصوت الذهبي،
   النطق العربي، البرزنتيشن التوأم، محركات الرندر، بوابات الجودة،
-  **الحركة الطبقية (09): parallax + دخول مستقل + كاميرا zoom/pan + Motion QC**.
+  **الحركة الطبقية (09): parallax + دخول مستقل + كاميرا zoom/pan + Motion QC**،
+  **مناطق النص الآمنة (10): إحداثيات 1920×1080 للعنوان/المسرح/الكابشن،
+  صفر قصّ، قواعد تصادم وauto-fit وفحص overlay**،
+  **لغة الأشكال والأيقونات (11): ممنوع مخطط كله مربعات — حاوية/ترس/درع/
+  سحابة/أسطوانة بيانات/سداسي pod بوصفات رسم**،
+  **إيقاع الأحداث (12): حدث بصري كل ≤2 ثانية + دفتر أحداث لكل مشهد**،
+  **نطق اللهجة المصرية (13): معجم عايز/كده/دلوقتي/بيشتغل، تشكيل
+  انتقائي، مصطلحات إنجليزية، بوابة transcribe-back**،
+  **الألوان المبهجة والخطوط (14): لوحة hex بتباين مقاس WCAG واقتران
+  Cairo/Plex بأحجام ثابتة**.
 - `research/` — زتونة أفضل صناع الشرح والكتب والفيديوهات الناجحة
   وريبو GitHub، بالعدّ والنسب والتراخيص.
 - `templates/` — قوالب جاهزة: بريف، بيت شيت، إخراج صوت، تشيك ليست QC.
@@ -27,6 +36,12 @@ Brief → Problem Story → Script → Storyboard → Voice → Render → Prese
 6. أرقام وحقائق بمصدر؛ المجهول يتقال مجهول. لا وعود فيرال مضمونة.
 7. **لا مشهد ثابت > ثانيتين.** كل مشهد طبقات حية وكاميرا بتسافر وعناصر بتتبني؛
    سلايد ثابت + صوت = مرفوض مهما كان التصميم حلو (درس رفض فيديو كافكا v1).
+8. **لا حرف يتقصّ (10):** عنوان وكابشن وليبلز جوه مناطقها بإحداثيات
+   ثابتة وهامش 96px، وفحص overlay قبل التسليم.
+9. **لا مخطط كله مربعات (11):** كل مفهوم شكله يشبه معناه.
+10. **حدث كل ثانيتين (12):** دفتر أحداث لكل مشهد، أكبر فجوة ≤2s.
+11. **مصري طبيعي (13):** معجم اللهجة وتشكيل انتقائي وtranscribe-back.
+12. **مبهج ومقروء (14):** ألوان فرحانة بتباين مقاس، خطوط واضحة على الموبايل.
 
 ## مهارات مدمجة من iart-ai/explainer-video-skills (2026-12-17)
 اتنسخت بالكامل (29 ملف) من https://github.com/iart-ai/explainer-video-skills
@@ -40,6 +55,3 @@ Brief → Problem Story → Script → Storyboard → Voice → Render → Prese
 - `repo-launch-video/` — فيديو إطلاق ريبو.
 وكمان `scripts/` (أدوات فحص/كونتاكت شيت — تتراجع قبل أي تشغيل)،
 و`showcase.html`/`showcase.gif`، و`.claude-plugin/`.
-
-## Roblox Story System (added 2026-12-17)
-Skill: `skills/roblox-story-system/SKILL.md` — channel brand kit + 4-niche formula library (In This Town / Huss Huss Huss / Stand / Karma), uniqueness engine, idea-prompt and upload-package rules. Pipeline: idea (niche+uniqueness gate) -> script (hook sentence 1, <=4 characters/places, seeable beats) -> packaging (5 counted titles, pinned comment) -> publish checklist. Gate additions never lower existing rules: hook <=3s, rule visible Frame 0, twist/callback ending, no "Roblox" in name/handle/logo.

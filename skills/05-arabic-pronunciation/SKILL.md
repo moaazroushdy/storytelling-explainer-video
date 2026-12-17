@@ -1,6 +1,6 @@
 ---
 name: 05-arabic-pronunciation
-description: Storytelling explainer video skill — 05-arabic-pronunciation
+description: Storytelling explainer video skill — 05-arabic-pronunciation. Egyptian dialect layer in skill 13.
 ---
 
 # Arabic Pronunciation — النطق العربي
@@ -12,3 +12,16 @@ description: Storytelling explainer video skill — 05-arabic-pronunciation
   ← قاموس نطق ← إعادة صياغة الجملة.
 - بوابة: transcribe-back ومقارنة، صفر أخطاء تغير المعنى، سماع أول
   3 ثواني وآخر جملة. لا ادعاء 100%؛ الضمان حلقة قياس وإصلاح.
+
+## الطبقة المصرية (Skill 13 — إلزامية مع دي)
+النطق المصري الطبيعي له سكيل مكمّلة:
+`skills/13-egyptian-dialect-pronunciation` فيها:
+- **معجم اللهجة:** اكتب عايز/كده/دلوقتي/بيشتغل/عشان/لسه/هيحصل
+  وما…ش للنفي — مش فصحى مكسّرة (الجدول الكامل هناك).
+- **قواعد تشكيل دقيقة:** 4 حالات بس (ملتبس/شدة/اسم أول مرة/كلمة
+  فشلت)، ممنوع تشكيل كامل أو إعراب أواخر في نص مصري.
+- **مصطلحات إنجليزية:** إملاء منطوق في voice.txt (كافكا، سيرفر،
+  إيه بي آي) وصورة صحيحة في الكابشن، وشرح مصري أول مرة.
+- **بوابة transcribe-back موسعة:** صفر أخطاء معنى + رفض تحويل
+  المصري لفصحى نطقًا، إصلاح جراحي للجمل الفاشلة بس.
+أي تعارض: Skill 13 تحكم اللهجة، ودي تحكم سلم الإصلاح والبوابة.
