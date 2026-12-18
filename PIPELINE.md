@@ -124,25 +124,10 @@ Accessibility/localization, asset provenance ledger, incremental render/cache wi
 ## File-level audit addition (Skill 31, QC gate 16)
 713 trees enumerated (297,165 files); 42,038 skill/pipeline/QC files fetched/read, 56 skipped >256KB. Adopted: texture/lighting restraint, sound mix/master chain, facial/gesture/gaze acting, proof-frame approval + cold-audience/silent/first-frame tests, publishing package (chapters/SEO/aspect variants), screen/code/map scene types, silence/jump-cut/speed-ramp rules, caption reading-speed, rights ledger, derivatives. Evidence: `research/file-level-audit-713.md`.
 
-## Fine-Arts Character Drawing addition (Skill 32, character-art QC gate) — Character Drawing wiring (2026-12-17)
-Skill: `skills/32-fine-arts-character-drawing/SKILL.md` — user conditional order ("ولو طلعت حلوة حطها فى البايبلاين بتاع كل الفيديو ريبوز واعمل كومييت"), condition MET: v3 character art passed the beauty rubric (Sami avg ~8.8, Leila ~8.9; appeal/anatomy/silhouette/expression/color/consistency all ≥8). **Character-art QC gate — mandatory whenever a film/explainer has drawn or generated characters, before render/publish:** the character sheet is scored on the beauty rubric (appeal / anatomy / silhouette / expression / color / consistency), **avg ≥8 and no axis <7**, else regenerate/rework — no publish below the bar. **Kindergarten Figure ban:** crude code-drawn figures are banned as final art; generated/painted art at the beauty bar is mandatory (code may composite, rig and animate approved art, never originate final character drawing below the bar). Never lowers existing rules.
-
-## Pose library + wardrobe + owner feedback + sound/emotion (2026-12-17)
-- **Pre-flight:** read `docs/OWNER-FEEDBACK-LEDGER.md` (20 dated owner
-  corrections, each wired to its skill/gate) and run its "right first
-  time" checklist before scripting. New owner feedback is appended to
-  the ledger AND wired into its skill in the same commit.
-- **Pose library (Skill 32 §10):** every recurring character has a
-  40-pose mirrored emotion library; storyboard declares character +
-  pose number per beat (emotion arc → pose map), render composites
-  catalog cutouts. Reference: `assets/characters/sami-leila/`
-  (Sami 40 + Leila 40, catalog.json, POSE_LIBRARY.md, contact sheet).
-- **Wardrobe (Skill 32 §11):** smart-casual professional elegant
-  default, one wardrobe lock per character, recorded in catalog.
-- **Transition sounds (Skill 33):** SFX event ledger per scene,
-  ambience/weather matched to visuals (rain visible = rain audible),
-  foley, ducking under voice, silence as design, CC0 provenance;
-  QC gate in §8.
-- **Emotional speech (Skill 34):** per-line emotion direction sheet,
-  voice reacts to on-screen events, emphasis lands on visual beat,
-  casting matches character; audio-only + muted-visual QC tests.
+## Owner correction 2026-12-18 — Bright appetizing explainer + channel-grade voice (HARD GATE)
+Owner rejected an explainer whose frames were all black/dark: «الألوان كلها سودة مش تفتح النفس». This overrides any dark default:
+- **Explainer default is bright and appetizing (تفتح النفس):** warm cream `#FFF8EC` or sky-mist `#EAF6FF` background (60%), white/pastel cards, one saturated hero + one support colour (30/10), dark ink `#14213D` text. Saturated colours are fills/icons; text uses the deep variant of the same hue (contrast >=4.5:1, large >=3:1).
+- **Black/near-black background is banned as explainer identity.** Dark is allowed only for one declared peak/night beat, never the whole video, and never `#0B0B10`-style stickman identity imported into an explainer. Stickman dark identity does not transfer to explainers.
+- **Measured brightness gate before delivery:** extract a contact sheet (one frame per scene); every scene background must read light (mean frame luminance clearly light, no scene dominated by near-black), grayscale still reads, 168px thumbnail hero visible, mobile 390px readable. A dark contact sheet = FAIL, re-render, do not deliver.
+- **Voice = channel-grade golden announcer:** deep warm resonant male Egyptian delivery (egyptian-golden-announcer-voice + arabic-ai-voice-pronunciation + emotional-voice-storytelling), audition hardest line, selective tashkeel, numbers as spoken words, pause before verdict, pitch falls at close, -16 LUFS, no music unless ordered. Generic/default TTS (e.g. gTTS) or a flat/female default voice is a FAIL for channel explainers when golden male was the house voice. Transcribe-back + listen first 3s, peak and close.
+- Proof frame in final palette + voice audition are approved/checked before full render; colour script and voice choice are declared in the brief.
