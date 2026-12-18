@@ -101,3 +101,6 @@ Skill 05 حطّت الأساس (نصين، تشكيل انتقائي، سلم إ
 5. سماع بشري: أول 3 ثواني + آخر جملة + كل جملة فيها رقم/اسم.
    سجّل في تقرير QC: عدد الكلمات الفاشلة قبل/بعد الإصلاح.
 لا ادعاء «نطق 100%» — الضمان حلقة قياس وإصلاح موثقة.
+
+## Owner correction 2026-12-18 — Dialect gate (physics explainer rejected)
+«اللهجة مش مصرية… أنا عايز الصوت واللهجة مصرية». Fusha sentences with a few Egyptian words = FAIL. Every voice line must pass the read-aloud test: باء المضارع, عشان/كده/دلوقتي/ليه/إزاي, نفي ما…ش, spoken Egyptian numbers, selective tashkeel only, golden channel voice (never default TTS voice). Transcribe-back losing Egyptian markers = regenerate that line.
