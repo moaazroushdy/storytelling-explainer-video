@@ -138,3 +138,7 @@ Owner rejected a physics explainer: «اللهجة مش مصرية… الألو
 - **Presentation-grade opening (legendary-presentations دخلة جامدة) before any teaching:** first scene answers «ليه ده مهم؟ وهيفيدني في إيه؟» with a concrete life hook (phone/map/satellite/exam/money), a curiosity question, and a promise of payoff — never title+agenda, never starting with the definition. Structure: life hook → question → promise → concepts → verdict/benefit close that returns to the opening hook.
 - **Professional colour effort, not flat pastel:** bright appetizing base PLUS layered depth — gradient + soft colour washes, dot grid/texture, soft shadows under cards, glow/atmosphere rings, dashed animated orbit/paths, drifting parallax sparkles, scene pill + kicker + animated title underline, deep-teal caption pill with white text. One hero colour per scene + gold accent system-wide. Flat single-colour background with plain shapes = FAIL («مفيهاش مجهود»).
 - Proof: contact sheet (one frame/scene) checked for colour richness + brightness, caption readable at 390px, motion measured, voice audition hardest Egyptian line before full render.
+
+
+## Presentation Opening Gate (owner 2026-12-18)
+Mandatory `presentation-opening-video` skill before script/render: first 2 seconds, muted, stranger knows topic + stakes + open question (دخلة جامدة from legendary-presentations). No title/logo/agenda/definition first. Declaration + Gates G-OPEN-1..6; fail = rework opening.
