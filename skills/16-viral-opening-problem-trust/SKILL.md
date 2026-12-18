@@ -90,3 +90,6 @@ description: Viral opening (question/story hook in first 5s), problem clarity in
 فكرة ≤10 كلمات (1) + خطوات ≤3 (1) + خاتمة قابلة للمشاركة (1) +
 بذرة فضول محصودة (1). السكور توقع داخلي للجودة، مش وعد فيرال؛
 يتسجل قبل النشر ويتقارن بالنتيجة الفعلية بعدها.
+
+## Owner correction 2026-12-18 — Presentation opening for explainers
+Explainer opening = legendary-presentations دخلة جامدة: scene 1 is a life hook answering «ليه ده مهم؟ وهيفيدني في إيه؟» (phone/map/money/exam), plus an open question and a payoff promise. Definitions come after the viewer is convinced it matters. Close returns to the opening hook with the verdict/benefit. Title+agenda or definition-first opening = FAIL.
