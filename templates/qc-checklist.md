@@ -24,3 +24,10 @@
 - [ ] (16) اختبار وضوح المشكلة: إعادة صياغة صحيحة في جملة بعد أول 15–20 ثانية من شخص خارج البريف
 - [ ] (16) دليلان ثقة مختلفان قبل أول ادعاء حل + حدّ معلن قبل الـCTA، صفر دليل/ندرة/وعد مخترع
 - [ ] (16) فكرة ≤10 كلمات، خطوات ≤3، خاتمة ≤8 كلمات، سكور 16 ≥10/14 مسجل قبل النشر
+
+## 2026-12-19 gates
+- [ ] Definition NOT first; question/analogy→misconception→prediction→mechanism→definition last→break→application→retrieval
+- [ ] Opening tournament 5–8→beam3→blind pairwise; muted 2s topic+stakes+question
+- [ ] Art tournament 5–8→beam3; proof frame rubric avg>=8 no axis<7; 168px/grayscale; Docker-anchor comparison
+- [ ] Every transition declares SFX or deliberate silence+reason; loudness/true-peak; phone-speaker check
+- [ ] Final whole climb ≤3 rounds, bottleneck-first; contact sheet + transcribe-back verified

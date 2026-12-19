@@ -164,3 +164,13 @@ marginal gain/noise, evaluator disagreement, or cap — never very long loops.
 demand evidence, one promise, packaging candidates, presentation/process opening,
 hook, retention architecture, share/save/comment triggers, emotion arc, and
 calibrated score/gate. No production before pass or logged owner override.
+
+## First-Time-Right Art (owner order 2026-12-19)
+Mandatory before any art/visual production in this repo: read and apply
+`docs/FIRST_TIME_RIGHT_ART.md` — style bible + proof frame, 5–8 art-direction
+candidates screened to beam 3, blind pairwise finalists, beauty rubric
+avg>=8/no axis<7, Docker-terminal golden anchor, no full render/build before
+proof frame passes, predicted-vs-owner-verdict ledger. Openings: 5–8 candidates,
+muted first-2s topic+stakes+open question. Every transition declares intentional
+SFX or deliberate silence with reason in the SFX ledger; QC fails missing declarations.
+Subject routing: load skills/36-subject-explanation-core + matching domain skill (37 physics, 38 mathematics, 39 sciences, 40 language, 41 geography, 42 history, 43 sports). Definition last; brief must carry opening question, analogy+mapping table, misconception, prediction, mechanism visual, analogy break, retrieval/application. Hard gates preserved: bright cheerful colours, never black identity, Egyptian dialect golden male voice, no music unless ordered, Arabic veto, safe zones.

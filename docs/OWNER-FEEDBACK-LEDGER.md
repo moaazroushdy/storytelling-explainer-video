@@ -40,3 +40,6 @@ captions every word (9) · no generated text (10).
 Before delivery: Egyptian golden voice + emotion direction +
 transcribe-back (2,3,16) · SFX/ambience matched (16) · camera sync
 (8) · thumbnail beauty gate (17) · honest flaws + counts audit (18).
+
+## 2026-12-19 — owner order (explainer/art/subjects)
+Use Bounded Hill Climbing so explanation, openings/dakhlat and drawings are always better; drawings very beautiful/professional, simple-wow-suitable from the first time (Docker terminal explainer = golden anchor); EVERY transition has intentional SFX besides narration or deliberate silence with reason. Add subject-explanation skills (physics, mathematics, sciences, language, geography, history, sports): never start with the memorised definition — question/analogy, misconception, prediction, concrete example, visual mechanism, definition last, analogy break, application, retrieval. Wired into PIPELINE, templates, QC and skills 36–44 in this commit.

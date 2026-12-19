@@ -1,0 +1,30 @@
+---
+name: subject-language-explainer
+description: English / language explainer route under subject-explanation-core — question/analogy first, definition last, misconception + prediction + visual mechanism + analogy break point + retrieval.
+---
+# English / language Explainer (owner order 2026-12-19)
+Load `subject-explanation-core` first; this file adds only the domain moves.
+Comprehensible input first (Krashen/TPRS): compelling story at i+1, target structure heard many times in meaningful contexts before any rule; pop-up grammar in seconds, never a grammar lecture first. Establish meaning with picture/gesture, ask-a-story with circling questions, then read the same structures. Misconception: translate word-by-word. Retrieval = retell the story with one detail changed; pronunciation modelled slowly then natural speed, Egyptian-friendly contrasts named.
+Tournament: 5–8 question/analogy/example/visual candidates → beam 3 → blind
+pairwise; proof frame (Docker-terminal standard) before render; every
+transition declares SFX or deliberate silence; final whole max 3 rounds.
+## Sources & coverage honesty (2026-12-19)
+Essence adapted in own words from search-result inspection of **37 source
+snippets across 9 queries** (not full books/videos/courses studied; no invented
+quotes). Key anchors: Muller misconception/refutation research; Sanderson
+visual-intuition/concrete-before-general; Mayer multimedia + Sweller cognitive
+load/worked examples; Mazur peer instruction; retrieval/spacing/productive
+failure/concreteness fading; Krashen comprehensible input + TPRS; Wineburg-style
+historical thinking (sourcing/context/corraboration) + map/scale geography;
+Ericsson deliberate practice + motor-learning feedback/video analysis; Feynman
+plain-words gap-finding (later summary, not Feynman's own 4-step list).
+Representative URLs inspected:
+- https://www.scientificamerican.com/article/how-youtube-star-derek-muller-of-veritasium-is-challenging-scientific/
+- https://analyticsindiamag.com/ai-features/now-that-ai-has-all-the-answers-3blue1browns-grant-sanderson-says-humans-must-ask-better-questions
+- http://imej.wfu.edu/articles/2000/2/05/printver.asp
+- https://www.edgepedia.org/peer-instruction
+- https://sydrac.com/blog/science-of-learning-state-of-research
+- https://sdkrashen.com/content/articles/2015_tprs-contributions,_problems,_new_frontiers,_and_issues.pdf
+- https://www.structural-learning.com/post/teaching-history-strategies-guide
+- https://spikescience.com/journal/why-your-brain-learns-a-spike-differently-than-your-body-does-the-science-of-motor-learning-in-volleyball
+- https://basehalf.com/blog/feynman-technique

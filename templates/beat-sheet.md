@@ -8,3 +8,6 @@
 |5||Proof||||
 |6||Decision||||
 |7||Callback+Slogan||||
+
+## Per-beat declarations (2026-12-19)
+Each beat adds: visual transition | SFX or deliberate-silence reason | sync frame/word | provenance | ducking. Missing declaration = QC fail.
