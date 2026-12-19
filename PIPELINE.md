@@ -174,3 +174,18 @@ proof frame passes, predicted-vs-owner-verdict ledger. Openings: 5–8 candidate
 muted first-2s topic+stakes+open question. Every transition declares intentional
 SFX or deliberate silence with reason in the SFX ledger; QC fails missing declarations.
 Subject routing: load skills/36-subject-explanation-core + matching domain skill (37 physics, 38 mathematics, 39 sciences, 40 language, 41 geography, 42 history, 43 sports). Definition last; brief must carry opening question, analogy+mapping table, misconception, prediction, mechanism visual, analogy break, retrieval/application. Hard gates preserved: bright cheerful colours, never black identity, Egyptian dialect golden male voice, no music unless ordered, Arabic veto, safe zones.
+
+<!-- incomplete-list-open-loop:v1 -->
+## Incomplete-List Open Loop (owner order 2026-12-19)
+Where a list/table/checklist genuinely fits, consider the empty-table
+retention pattern (`skills/incomplete-list-open-loop/SKILL.md`): Frame 0
+shows a titled incomplete table/list/scale with named rows, muted-readable
+(topic + stakes + open question in 2s, presentation-opening and
+process-first compatible); rows fill one by one on beats, strongest/verdict
+row last, completed table held at the end. Adaptation here: comparison/misconception table; question or analogy as title, definition last.
+Declare row count + fill times in the brief/plan; every promised row paid
+off, no fake/padded rows, safe-zone/168px readability, SFX or deliberate
+silence per row fill. Bounded hill-climb tournament on list title, row
+order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
+vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
+(8.3M -> 43.9M creator-reported repost example, not controlled proof).
