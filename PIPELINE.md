@@ -190,3 +190,5 @@ text-on-world, word cuts, audit render, comment-gate option.
 Any explainer-video request runs THIS pipeline (brief→problem story→script→storyboard→event ledger→golden Egyptian voice→render→QC) + explainer skill. Ad-hoc slideshow builds are banned; name the repo/pipeline in delivery.
 
 Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` — hypothesis before publish, retention drops named/fixed one variable, format repetition.
+
+- **claude-content-team-14** (`skills/claude-content-team-14/SKILL.md`): 14 verified Claude content tools routed by stage — Apify/YouTube MCP success analysis Stage 0, /watch reference teardown, Shotcraft/OpenMotion/Stickman-Director/Remotion production, FFmpeg self-verify QC, Herk/Claude-Shorts editing; owner laws override tool defaults.
