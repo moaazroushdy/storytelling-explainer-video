@@ -143,123 +143,50 @@ Owner rejected a physics explainer: «اللهجة مش مصرية… الألو
 ## Presentation Opening Gate (owner 2026-12-18)
 Mandatory `presentation-opening-video` skill before script/render: first 2 seconds, muted, stranger knows topic + stakes + open question (دخلة جامدة from legendary-presentations). No title/logo/agenda/definition first. Declaration + Gates G-OPEN-1..6; fail = rework opening.
 
-<!-- bounded-hill-climbing:v1 -->
-## Bounded Hill Climbing — every stage + final whole
+<!-- sound-library-sfx:v1 -->
+## Sound Library SFX — مكتبة الأصوات (owner order 2026-12-19)
+Audio stage MUST load `skills/sound-library-sfx/SKILL.md`: any sound
+(خطوات footsteps, دقة ساعة clock tick, whoosh, paper/printer, conveyor,
+stamp, SMS, ambience, cartoon movement) resolved core-library (96 CC0) →
+synthesise → approved external (Kenney CC0 / Openverse cc0,by / Freesound
+CC0-BY / Pixabay manual / Sonniss local; BBC + CC BY-NC banned), mixed as
+separate layers beside narration (A voice / B element foley / C transition /
+D ambience / E music only when ordered), peak-aligned to event frames,
+ducked under voice, -14 LUFS / <=-1.5 dBTP measured, SFX ledger with
+deliberate-silence reasons. QC hard-fails missing ledger/licence rows.
+Central library: ~/workspace/custom-skills/sound-library-sfx/library/
+(regenerate: scripts/synth_library.py; search Arabic/English:
+scripts/search_sounds.py خطوات).
 
-Core: [skills/bounded-hill-climbing/SKILL.md](skills/bounded-hill-climbing/SKILL.md). This repo uses bounded
-candidate tournaments at every meaningful stage and again on the final whole:
-diverse candidates → frozen objective + hard gates → cheap screening → diverse
-beam/Pareto → one-lever refinement → keep only measured improvement above noise →
-ledger → final-whole climb. Micro budget = 3 candidates/beam 2/1+1 rounds.
-Standard = 5–8 screened to beam 3, max 2 refinement rounds/stage + max 3 final
-rounds. Deep only by explicit owner order. Stop on target, 2 no-keep rounds,
-marginal gain/noise, evaluator disagreement, or cap — never very long loops.
+## Scene / Background / Faces skills (2026-12-19)
+Mandatory at look+motion stages, copied from studio-stick-man-wow:
+`skills/scene-composition/` (three planes, silent-read gate),
+`skills/background-art/` (L0/L1 set, palette lock, Arabic signage in render
+layer), `skills/background-motion/` (ambient loops + subtlety budget + SFX
+hooks), `skills/faces-expressions/` (neck invariant, gaze-before-head,
+blink cadence, expression sheet). Proof frame must pass all four gates.
 
-- **Domain:** video
-- **Stage map:** Stage 0 Viral Front Gate → learner outcome → cold open → story/analogy → storyboard/art → voice → edit/transition → final whole → publish/measure
-- **Every existing skill** carries a skill-specific Bounded Hill-Climb Contract.
-- **Ledger:** `docs/hill-climb-ledger.md`.
+<!-- montage-editing:v1 -->
+## Montage editing stage (mandatory)
+Edit/cut stage MUST load `skills/montage-editing/SKILL.md`: story-first
+EDL before timeline work, Murch Rule of Six, Eisenstein montage type
+declared per sequence, cut on action, J/L cuts, pacing curve per format,
+transitions with meaning + SFX sync, and ALL audio layers together —
+narration + element foley + transitions + ambience ducked under voice,
+never dropping one layer to save another (missing layer = named open
+item, not a finished edit). QC: audit_edit.py loudness/silence/black/
+freeze/scene report + frame strip + muted and eyes-closed passes.
 
-**Stage 0 Viral Front Gate is mandatory before script/render:** seed viewer/persona,
-demand evidence, one promise, packaging candidates, presentation/process opening,
-hook, retention architecture, share/save/comment triggers, emotion arc, and
-calibrated score/gate. No production before pass or logged owner override.
+## Element distribution + friendly faces (2026-12-19)
+Mandatory: element-distribution layout sketch gate (real-place layout; exam/classroom = desk grid rows x columns + aisles, perspective scale, collision checks) before art; faces-expressions friendly-appeal rules (small mouths, NO teeth grids/scary grins unless villain declared, soft brows, gaze+blink).
 
-## First-Time-Right Art (owner order 2026-12-19)
-Mandatory before any art/visual production in this repo: read and apply
-`docs/FIRST_TIME_RIGHT_ART.md` — style bible + proof frame, 5–8 art-direction
-candidates screened to beam 3, blind pairwise finalists, beauty rubric
-avg>=8/no axis<7, Docker-terminal golden anchor, no full render/build before
-proof frame passes, predicted-vs-owner-verdict ledger. Openings: 5–8 candidates,
-muted first-2s topic+stakes+open question. Every transition declares intentional
-SFX or deliberate silence with reason in the SFX ledger; QC fails missing declarations.
-Subject routing: load skills/36-subject-explanation-core + matching domain skill (37 physics, 38 mathematics, 39 sciences, 40 language, 41 geography, 42 history, 43 sports). Definition last; brief must carry opening question, analogy+mapping table, misconception, prediction, mechanism visual, analogy break, retrieval/application. Hard gates preserved: bright cheerful colours, never black identity, Egyptian dialect golden male voice, no music unless ordered, Arabic veto, safe zones.
+## Documentary Film Mode (2026-12-23)
+«فيلم وثائقي شيق» -> skills/32-documentary-film-mode + explainer
+§Documentary Film Mode + 2d-documentory-skill. FACTS/claims ledger,
+text-on-world, word cuts, audit render, comment-gate option.
 
-<!-- incomplete-list-open-loop:v1 -->
-## Incomplete-List Open Loop (owner order 2026-12-19)
-Where a list/table/checklist genuinely fits, consider the empty-table
-retention pattern (`skills/incomplete-list-open-loop/SKILL.md`): Frame 0
-shows a titled incomplete table/list/scale with named rows, muted-readable
-(topic + stakes + open question in 2s, presentation-opening and
-process-first compatible); rows fill one by one on beats, strongest/verdict
-row last, completed table held at the end. Adaptation here: comparison/misconception table; question or analogy as title, definition last.
-Declare row count + fill times in the brief/plan; every promised row paid
-off, no fake/padded rows, safe-zone/168px readability, SFX or deliberate
-silence per row fill. Bounded hill-climb tournament on list title, row
-order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
-vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
-(8.3M -> 43.9M creator-reported repost example, not controlled proof).
+## Owner correction 2026-12-23 — Explainer requests MUST use this repo
+«ايه القرف دا انا لما اطلب فيديو اكسبلينر تستخدم الريبو بتاعتى بتاعة الاكسبلينر علشان تعمل بيها الفيديو»
+Any explainer-video request runs THIS pipeline (brief→problem story→script→storyboard→event ledger→golden Egyptian voice→render→QC) + explainer skill. Ad-hoc slideshow builds are banned; name the repo/pipeline in delivery.
 
-## Motion-Graphics Style Clone (owner order 2026-12-19)
-
-Reference-video style extraction lives at `skills/motion-graphics-style-clone/SKILL.md` (forensic Phase 1 -> reusable style package Phase 2 -> validation Phase 3). Pipeline rule: when the owner sends a reference video and asks for its style (انسخ الستايل / اعمل زي الفيديو ده), run this skill first — measure HEX palette, type %H, motion ms+easing/stagger/overshoot, scene table, parameterized templates — then produce inside this repo's pipeline. Viral Stage 0, bounded hill-climbing tournaments, proof frame, captions-artistry, Arabic RTL words-only, SFX per transition. Style only; never copyrighted characters/logos/music.
-
-## Abdo Builds Things skills in this pipeline (owner order 2026-12-19)
-
-Extracted by studying the Abdo Builds Things channel; canonical source: https://github.com/moaazroushdy/abdo-builds-things-skills (money figures there are the creator's claims pre-expenses, never profit promises). Invoke each skill at its pipeline stage, not as parked files:
-
-- `skills/abdo-builds-things/code-cartoon-channel/SKILL.md` — idea/script stage: measured style + approved start frame + voice-first before any animation/render.
-- `skills/abdo-builds-things/agent-qc-before-delivery/SKILL.md` — pre-delivery gate: contact sheet, reference comparison, invented-items file before owner sees output.
-- `skills/abdo-builds-things/design-system-from-reference/SKILL.md` — style-lock/proof-frame stage: one reference image -> measured design system for every screen/scene.
-- `skills/abdo-builds-things/shorts-proof-of-work/SKILL.md` — publish cadence: proof-of-work Shorts that sell the long video and clients.
-- `skills/abdo-builds-things/content-money-math/SKILL.md` — Stage 0 greenlight: RPM/break-even after subscription+time before producing content.
-- `skills/abdo-builds-things/guides-lead-magnet/SKILL.md` — publish/distribution stage: every video/experiment becomes a tools page + calculator that captures leads.
-- `skills/abdo-builds-things/ai-editing-chatcut/SKILL.md` — edit/montage stage: chat-driven editing, Arabic captions as motion graphics.
-
-Hard gates stay: approved start/proof frame before render, agent QC before delivery, break-even math before production spend, no invented numbers.
-
-<!-- virality-analyzer-gates:v1 -->
-## Virality Analyzer gates — BEFORE advice + AFTER final test (owner order 2026-12-19)
-
-Every video in this repo passes the measuring instrument twice. Analyzer:
-https://github.com/moaazroushdy/virality-analyzer-pipeline (embedded copy in
-viral-video-system `tools/virality-analyzer/`). This adds measurement; it
-never lowers any existing rule/gate in this repo — stricter rule wins.
-
-### BEFORE production (Stage 0 / packaging / script lock — advice loop)
-Once title + thumbnail concept + script/plan exist, BEFORE render or
-generation spend:
-```bash
-python3 -m virality analyze --script script.txt --title "<title>" \
-  --thumb-text "<=4 words>" --platform shorts --out <package>/before/
-```
-Apply ranked fixes one lever at a time (bounded hill-climbing: micro
-3 candidates/1+1 rounds, standard beam 3, max 2 rounds/stage), re-score
-each lever, keep only gains above noise (~3 pts). Target >=75; 60-74 fix
-loop; <60 redesign premise/packaging before spending. Record BEFORE score
-+ levers changed in the plan/brief.
-
-### AFTER production (final gate before publish — test)
-On the final mp4 with real title/thumbnail/transcript:
-```bash
-python3 -m virality analyze final.mp4 --title "<title>" \
-  --thumbnail thumb.png --thumb-text "<hook>" --transcript captions.srt \
-  --platform shorts --out <package>/after/
-```
-Exit code = gate: >=75 publish-eligible; 60-74 fix the ONE named lever,
-re-score once (max 3 final-whole rounds); <60 reject/rework; garbled
-Arabic veto at any score. Save report.md/json + contact sheet beside the
-video package. No publish without an AFTER report or a recorded owner
-override. After publishing, log predicted vs real (48h/7d) in the
-viral-video-system calibration log; weights change only above the
-500-view sample floor.
-
-<!-- hook-taxonomy-mandatory:v1 -->
-## Hooks Mandatory (owner order 2026-12-20)
-Every video/output here MUST pass the hook gate
-(`skills/hook-taxonomy-mandatory/SKILL.md`, 36 hook types:
-anticipation, fake-out, danger, curiosity gap, incomplete list,
-process-first, before/after, impossible number, villain, confession,
-wrong-answer, countdown, comparison, shock, question, pattern
-interrupt, audio/text hooks, and more). No script/render without
-declared hook: types, source scene, Frame 0, 0-4 word text, first
-line, first sound, open question, stakes, partial/full payoff times.
-STORY LAW: open at the MOST EXCITING scene (cold open / in medias
-res), withhold its outcome, then rewind/continue and return to that
-scene for payoff; never setup/greeting/logo/title/definition first.
-Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES -> beam 3
--> blind pairwise; partial payoff ~25%, re-hook 40-60%, full payoff +
-callback. Adaptation here: question/misconception/danger-demo opening, definition last, mechanism payoff. Truth/Arabic veto;
-measure VVSA/stayed + APV/completion, predicted vs realised logged.
-Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
-claim, lead-magnet engagement, not proof); no hook guarantees virality.
+Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` — hypothesis before publish, retention drops named/fixed one variable, format repetition.
