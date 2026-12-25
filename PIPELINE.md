@@ -56,14 +56,21 @@ Skills: `skills/12-event-rhythm` + `skills/10-text-placement-safe-zones`.
 كابشن y880–1016، هامش 96px) وقواعد تصادم وauto-fit — **ممنوع حرف
 يتقصّ أو يلمس الحافة**.
 
-## 5. Voice — الصوت الذهبي المصري
-Skills: `skills/04-egyptian-golden-announcer-voice` + `skills/26-audio-sfx-music-sync` + `skills/27-transcript-editing-captions` +
+## 5. Voice — الصوت الذهبي المصري المتشكل مظبوط (نظام ai-cinema، أمر مالك 2026-12-25)
+Skills: **`skills/33-arabic-voice-precision` (العمق القانوني — منسوخ
+من ai-cinema-director: تشكيل انتقائي + قواعد مصري §12 + لينت آلي)**
++ `skills/04-egyptian-golden-announcer-voice` + `skills/26-audio-sfx-music-sync` + `skills/27-transcript-editing-captions` +
 `skills/05-arabic-pronunciation` + `skills/13-egyptian-dialect-pronunciation`.
-نصين: voice.txt منطوق وكابشن مقروء. لهجة مصرية طبيعية بمعجم 13
-(عايز/كده/دلوقتي/بيشتغل)، تشكيل انتقائي بأربع حالات بس، مصطلحات
-إنجليزية بإملاء منطوق في الصوت وصورة صحيحة في الكابشن. توليد،
-transcribe-back (صفر أخطاء معنى + لا تحويل لفصحى)، إصلاح الكلمات
-الفاشلة بس، -16 LUFS، من غير موسيقى افتراضيًا لو العميل طلب.
+نسختان لكل سطر: voice.txt منطوقة كما تُسمع قاهريًا (قاف عامية همزة
+`هَتْإِبِلْ`، ة هاء `جُوَّا الْوَرْشَهْ`، بادئات `أَنَا بَـ/بِتِـ/بِيِـ`
+وضمة الباء ممنوعة، أرقام كلمات منفصلة، أجنبي بإملاء منطوق، لا `...`
+أبدًا) وكابشن نظيفة بالإملاء المعتاد. **قبل التوليد إلزامي:**
+`python3 skills/33-arabic-voice-precision/scripts/tashkeel_lint.py voice.txt`
++ `arabic_text.py --strict-egyptian` (خروج غير صفري = إصلاح قبل أي
+توليد) + audition أصعب سطر (أسماء/أرقام/قاف/ة) + قراءة بصوت عالٍ.
+توليد، transcribe-back Whisper `--language ar` (صفر أخطاء معنى + لا
+انزلاق فصحى/خليجي)، إصلاح الكلمات الفاشلة بس، -16 LUFS، من غير
+موسيقى إلا بأمر. **عربي مشوّه/خليجي/فصحى بدل مصري = فيتو مطلق.**
 
 ## 6. Render — محرك حسب الشكل
 Skills: `skills/22-awesome-video-skills-map` (اختيار الأداة بالوظيفة/
@@ -195,5 +202,6 @@ Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` — hypothesis befor
 
 - **youtube-agent-11** (2026-12-23): 11 YouTube skills studied full (plan/viral-outliers/script-hooks21/package/retention/shorts/edit/SEO/chapters/comments/audit), MIT source adapted own words, mapped to pipeline stages; owner laws override. `skills/youtube-agent-11/SKILL.md`
 
-Wonder-question overlay: `skills/wonder-question-faith-close/SKILL.md` — science/nature: wonder question, analogy, mechanism, proof, exact verse close (owner 2026-12-25).
-Fassasly style overlay: `skills/fassasly-explainer-style/SKILL.md` — two-world stage, amber #FAB609 border + caption keyword chip, cream diagram board, zoom-lens callouts (owner 2026-12-25).
+Wonder-question overlay: `skills/wonder-question-faith-close/SKILL.md` — for science/nature explainers: wonder question, analogy mapping, mechanism, proof experiment, exact verse/wonder close (owner 2026-12-25).
+Fassasly style overlay: `skills/fassasly-explainer-style/SKILL.md` — visual grammar for the same lane: two-world stage (painted nature ↔ cream diagram board #FBF3E6), amber #FAB609 border + caption keyword chip, zoom-lens callouts, icon arrows; proof frames + QC in skill (owner 2026-12-25).
+Arabic voice precision (owner 2026-12-25): `skills/33-arabic-voice-precision/SKILL.md` — ai-cinema-director Arabic voice system copied whole (selective tashkeel, Egyptian §12 phonetic spelling, dual spoken/caption scripts, tashkeel_lint + arabic_text gates, hardest-line audition, transcribe-back); Stage 5 + QC hard fail garbled/Gulf/fusha-instead-of-Egyptian.
