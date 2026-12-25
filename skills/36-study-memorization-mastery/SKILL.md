@@ -137,3 +137,13 @@ description: مهارة المذاكرة والحفظ للامتحان — أف�
 ## Bounded hill climbing
 مرشحون متنوعون للطريق/الأيقونات/الحزم ← beam 3 ← إصلاح رافعة واحدة
 (ربطة، صورة، وقفة استرجاع) وقياس بالاسترجاع لا بالذوق. سقف جولات معلن.
+
+## Exam-language & level law (owner correction 2026-12-25)
+Teach in the subject's exam language, in the lecture's OWN wording:
+narration anchored to lecture sentences, on-screen key phrases verbatim,
+questions as written. Never invent alternative terminology; simplification
+is a short labelled bridge ("In short") back to lecture phrasing.
+Visual level = study level: university subject = sophisticated
+editorial/museum motion graphics (architectural diagrams, maps, timelines,
+comparative panels, scholarly typography), never primary-school cartoon.
+Violation = FAIL and redo, never deliver.
