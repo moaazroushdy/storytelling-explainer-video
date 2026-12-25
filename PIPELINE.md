@@ -32,6 +32,16 @@ But/Therefore، رقم واحد في الجملة. اقرأ بصوت عالٍ؛ 
 في الخاتمة؛ سكور 16 من 14 وأقل من 10 = إعادة كتابة. أي دليل أو
 ندرة أو وعد مخترع = FAIL فوري.
 
+
+## 2.5 Study/Exam Route — مذاكرة وامتحان (أمر مالك 2026-12-25)
+Skill: `skills/36-study-memorization-mastery` (+ fassasly-explainer-style
+شكلًا + subject-explanation بنيةً). أي شرح مذاكرة/محاضرة/امتحان: طريق
+ذاكرة واحد مرئي دائمًا بمحطات عصور وعلامة «إحنا هنا»، صورة وموشن لكل
+معلومة (ممنوع كارت نص ثابت لمعلومة جديدة)، ربط سبب←نتيجة بين كل
+جزأين، ألوان ثابتة لكل قسم، وقفات استرجاع بعد كل حزمة واختبار أخير
+مخلوط، وتسليم ثلاثي: فيديو + خريطة ذاكرة صفحة واحدة + خطة مراجعة
+متباعدة. بوابة: كل معلومة لها محطة+صورة+ربطة+استرجاع، نقص = FAIL.
+
 ## 3. Storyboard — مسرح طبقات لكل جملة
 Skills: `skills/03-visual-metaphor-storyboard` + `skills/23-3d-25d-depth-camera` + `skills/24-character-continuity-rig` + `skills/25-style-bible-proof-frame` +
 `skills/09-layered-motion-design` + `skills/11-shapes-icons-visual-language` +
