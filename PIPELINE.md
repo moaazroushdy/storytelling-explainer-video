@@ -194,3 +194,6 @@ Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` — hypothesis befor
 - **claude-content-team-14** (`skills/claude-content-team-14/SKILL.md`): 14 verified Claude content tools routed by stage — Apify/YouTube MCP success analysis Stage 0, /watch reference teardown, Shotcraft/OpenMotion/Stickman-Director/Remotion production, FFmpeg self-verify QC, Herk/Claude-Shorts editing; owner laws override tool defaults.
 
 - **youtube-agent-11** (2026-12-23): 11 YouTube skills studied full (plan/viral-outliers/script-hooks21/package/retention/shorts/edit/SEO/chapters/comments/audit), MIT source adapted own words, mapped to pipeline stages; owner laws override. `skills/youtube-agent-11/SKILL.md`
+
+Wonder-question overlay: `skills/wonder-question-faith-close/SKILL.md` — science/nature: wonder question, analogy, mechanism, proof, exact verse close (owner 2026-12-25).
+Fassasly style overlay: `skills/fassasly-explainer-style/SKILL.md` — two-world stage, amber #FAB609 border + caption keyword chip, cream diagram board, zoom-lens callouts (owner 2026-12-25).
