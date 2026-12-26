@@ -225,3 +225,13 @@ Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` — hypothesis befor
 Wonder-question overlay: `skills/wonder-question-faith-close/SKILL.md` — for science/nature explainers: wonder question, analogy mapping, mechanism, proof experiment, exact verse/wonder close (owner 2026-12-25).
 Fassasly style overlay: `skills/fassasly-explainer-style/SKILL.md` — visual grammar for the same lane: two-world stage (painted nature ↔ cream diagram board #FBF3E6), amber #FAB609 border + caption keyword chip, zoom-lens callouts, icon arrows; proof frames + QC in skill (owner 2026-12-25).
 Arabic voice precision (owner 2026-12-25): `skills/33-arabic-voice-precision/SKILL.md` — ai-cinema-director Arabic voice system copied whole (selective tashkeel, Egyptian §12 phonetic spelling, dual spoken/caption scripts, tashkeel_lint + arabic_text gates, hardest-line audition, transcribe-back); Stage 5 + QC hard fail garbled/Gulf/fusha-instead-of-Egyptian.
+
+<!-- raw-to-edited-layers:v1 -->
+## Raw-to-Edited Layers — طبقات من الخام للممنتج (owner order 2026-12-26)
+Mandatory at edit/QC/pre-publish: load `skills/raw-to-edited-layers/SKILL.md`.
+5-layer gate Raw story → Captions → Zoom/pattern interrupts (visual change
+≤2-3s, no still >3s) → Graphics (purpose test, ≤3 elements) → BGM&SFX
+(music ONLY when owner ordered; Arabic veto stands). Raw-vs-edited
+before/after proof strip in package; one-variable 24/48h measurement.
+Never lowers captions-artistry/trending-caption-motion/hollywood-camera/
+sound-library-sfx/professional-montage rules.
