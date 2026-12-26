@@ -246,3 +246,16 @@ x140–760 y300–420 never covered, red error zone hard veto. Move is a lever
 inside the hook tournament; one-variable 24/48h measurement, <500 views =
 no conclusion. Source reel weak engagement (130 likes) = hypothesis, not
 proof. Never lowers hook-taxonomy-mandatory / دخلة جامدة / safe-zones.
+
+<!-- precision-evidence-explainer-style:v1 -->
+## Precision-Evidence Explainer Style — شرح الدقة والدليل (owner order 2026-12-26)
+For precision/count/contrast topics (same X, different Y; word present everywhere
+except once; exact matching counts): load
+`skills/precision-evidence-explainer-style/SKILL.md`. Evidence ladder hook ≤6s →
+primary source verbatim → corpus count with visible zero → named-authority
+mechanism → second symmetry count → bookend verdict + close. Dark wireframe stage,
+gold/cyan colour-locked sides, word-synced keyword headlines (no subtitle track),
+175–185 wpm, visual event ≈0.7s, zero hard cuts. HARD GATE: every count recounted
+from primary text with declared method before script; verses exact/attributed or
+none; reference counts are claims until verified. Measured from Istiqama reel
+1714501877247723; teardown in owner files istiqama-precision-teardown.
