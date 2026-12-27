@@ -270,3 +270,9 @@ Explainer note: safe-zone exception stands; دخلة جامدة governs the open
 <!-- abdulrhman-cinematic-system -->
 ## AbdUlrh Man Cinematic System (2026-12-26)
 Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: Sensory analogy §1.3 ordinary-object §5.22 voice §3. Owner laws win; measure 24/48h.
+
+
+<!-- ace-music-production -->
+## ACE Music (owner 2026-12-27)
+Music generation via ACE Music V1 Flash fork + Colab T4 notebook, skill `ace-music-production`: Egyptian lyrics, style formula, 3-seed tournament, Arabic ear veto, -14 LUFS, licence check. Music ONLY when owner orders; never with Quran recitation.
+
